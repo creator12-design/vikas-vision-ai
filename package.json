@@ -1,0 +1,23 @@
+{
+  "name": "vikas-vision-ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build frontend",
+    "dev": "vite frontend"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "lucide-react": "^0.513.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.8",
+    "vite": "^6.4.1",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "three": "0.180.0"
+  }
+}

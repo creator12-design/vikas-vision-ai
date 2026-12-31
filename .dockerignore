@@ -1,0 +1,12 @@
+.git
+*.mp4
+.env
+.venv
+node*
+frontend/dist
+outputs
+models
+*.log
+.ruff_cache
+vision-source.zip
+**/__pycache__

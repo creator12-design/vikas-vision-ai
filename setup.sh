@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+if [[ "${1:-}" == "--ai" ]]; then python -m pip install -r ai_engine/requirements.txt; fi
+npm ci
+npm run build
+exec python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
